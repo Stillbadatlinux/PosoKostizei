@@ -1,0 +1,41 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+import { unitLines, quantile, isCompany } from '../pipeline/prices.mjs';
+import { latin, models } from '../pipeline/text.mjs';
+import { parseRobots } from '../pipeline/http.mjs';
+import { fromJsonLd, parseManual } from '../pipeline/retail.mjs';
+import { build, match } from '../pipeline/build.mjs';
+const catalog = JSON.parse(fs.readFileSync(new URL('../catalog.json', import.meta.url)));
+const P = id => catalog.products.find(p => p.id === id);
+const line = (quantity, costWithoutVAT, shortDescription = 'x') => ({ quantity, costWithoutVAT, shortDescription });
+const c = (totalCostWithoutVAT, ...objectDetailsList) => ({ totalCostWithoutVAT, objectDetailsList });
+
+test('cost field read as line total when the lines sum to the contract', () => { const r = unitLines(c(1000, line(10, 600), line(4, 400))); assert.equal(r.how, 'line-total'); assert.deepEqual(r.lines.map(l => l.net), [60, 100]); });
+test('cost field read as unit price when quantity × cost sums to the contract', () => { const r = unitLines(c(1000, line(10, 60), line(4, 100))); assert.equal(r.how, 'unit-price'); assert.deepEqual(r.lines.map(l => l.net), [60, 100]); });
+test('contracts that do not add up are rejected', () => { assert.equal(unitLines(c(999, line(10, 60), line(4, 30))).how, 'mismatch'); assert.equal(unitLines(c(10, line(null, 10))).how, 'incomplete'); });
+test('a lump sum with quantity 1 and a plural description is not a unit price', () => { const [l] = unitLines(c(900, line(1, 900, 'Προμήθεια οθόνες 24" ιντσών'))).lines; assert.equal(match(P('monitor-24'), l), null); });
+test('Greek look-alike letters match Latin patterns', () => { assert.equal(latin('ΗΡ Α4'), 'HP A4'); assert.ok(match(P('paper-a4'), { desc: 'Χαρτί Α4 80gr', net: 3.5, qty: 100 })); });
+test('a five-ream box becomes five reams', () => { const m = match(P('paper-a4'), { desc: 'Χαρτί Α4 (κουτί 5 δεσμίδων)', net: 17.5, qty: 10 }); assert.equal(m.net, 3.5); assert.equal(m.qty, 50); });
+test('A3 paper and A/C servicing are excluded', () => { assert.equal(match(P('paper-a4'), { desc: 'ΧΑΡΤΙ Α4 ΚΑΙ Α3', net: 4, qty: 9 }), null); assert.equal(match(P('ac-12000'), { desc: 'Συντήρηση κλιματιστικών 12000 BTU', net: 300, qty: 9 }), null); });
+test('model extraction skips specifications', () => assert.deepEqual(models('Εκτυπωτής ΗΡ LaserJet M404dn 1200dpi 256MB'), [{ brand: 'HP', model: 'M404DN' }]));
+test('sole traders are not named, companies are', () => { assert.ok(isCompany('ΠΑΡΑΔΕΙΓΜΑ Α.Ε.')); assert.ok(isCompany('ΔΟΚΙΜΗ ΙΚΕ')); assert.ok(!isCompany('ΠΑΠΑΔΟΠΟΥΛΟΣ ΓΕΩΡΓΙΟΣ')); });
+test('food is grossed up at 13%, services are not goods, generic goods use the middle shop price', () => {
+  const k = build({ catalog, contracts: [{ ...c(120, line(100, 120, 'ΓΑΛΑ ΦΡΕΣΚΟ 1 ΛΙΤΡΟ')), referenceNumber: 'X' }], retail: [1, 2, 9].map(price => ({ product: 'milk-fresh', store: 'S', price, url: 'https://e.gr', at: '2026-12-01' })) }).products[0];
+  assert.equal(k.gov.mid, 1.36); assert.equal(k.ref, 2); assert.equal(match(P('ac-12000'), { desc: 'Εγκατάσταση κλιματιστικού 12000 BTU', unit: 'Υπηρεσία', net: 300, qty: 9 }), null); });
+test('single-model prices need a check against the signed contract, which overrides the register', () => {
+  const contracts = [{ ...c(4600, line(10, 4600, 'Εκτυπωτές Lexmark MS431dw')), referenceNumber: 'A' }];
+  const none = build({ catalog, contracts }); assert.equal(none.products.length, 0); assert.equal(none.checks.withheld, 1);
+  const p = build({ catalog, contracts, verified: [{ product: 'lexmark-ms431dw', adam: 'A', net: 215 }] }).products[0]; assert.equal(p.gov.mid, 266.6); assert.ok(p.buys[0].ok); });
+test('generic outliers are held back until verified; packs can be corrected', () => {
+  const mk = (id, cost) => ({ ...c(cost * 10, line(10, cost * 10, 'ΧΑΡΤΙ Α4')), referenceNumber: id }); const contracts = [mk('a', 2.5), mk('b', 2.6), mk('c', 2.4), mk('d', 9.95)];
+  assert.equal(build({ catalog, contracts }).products[0].gov.n, 3);
+  const q = build({ catalog, contracts, verified: [{ product: 'paper-a4', adam: 'd', net: 1.99, pack: 5 }] }).products[0]; assert.equal(q.gov.n, 4); assert.equal(q.gov.qty, 80); });
+test('quantile', () => { assert.equal(quantile([3, 1, 2], .5), 2); assert.equal(quantile([], .5), null); });
+test('robots rules: longest match wins', () => { const ok = parseRobots('User-agent: *\nDisallow: /search\nAllow: /search/about\nDisallow: /*?q='); assert.ok(ok('/p/1')); assert.ok(!ok('/search?x')); assert.ok(ok('/search/about')); assert.ok(!ok('/a?q=1')); });
+test('retail JSON-LD, Greek price format and manual csv', () => {
+  assert.deepEqual(fromJsonLd('<script type="application/ld+json">{"@graph":[{"@type":"Product","name":"X","offers":{"@type":"Offer","price":"1.299,90","priceCurrency":"EUR"}}]}</script>'), { title: 'X', price: 1299.9, inStock: true });
+  assert.equal(parseManual('h\npaper-a4;Shop;T;3,90;https://e.gr/1;2026-12-01\npaper-a4;Shop;T;3,90;javascript:1;2026-12-01').length, 1);
+});
+test('build joins purchases with shop prices and keeps the sources', () => {
+  const d = build({ catalog, contracts: [{ ...c(350, line(100, 350, 'ΧΑΡΤΙ Α4 80ΓΡ')), referenceNumber: '26SYMV000000001', contractRelatedADA: { number3: '9ΒΗ6Ω96-6Ψ8, 95ΟΣΩ96-ΦΚΦ' }, organization: { value: 'ΔΗΜΟΣ ΔΟΚΙΜΗΣ' }, contractSignedDate: '2026-11-02' }], retail: [{ product: 'paper-a4', store: 'S', title: 'T', price: 4, url: 'https://e.gr', at: '2026-12-01' }] });
+  assert.equal(d.products.length, 1); assert.equal(d.products[0].gov.mid, 4.34); assert.equal(d.products[0].buys[0].ada.length, 2); assert.equal(d.products[0].retail[0].price, 4);
+});

@@ -1,0 +1,8 @@
+node_modules/
+data/raw/
+site/lines/
+site/data.json
+.env
+.env.*
+data/settings.json
+.DS_Store

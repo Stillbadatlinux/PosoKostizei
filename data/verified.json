@@ -1,0 +1,114 @@
+[
+ {
+  "product": "lexmark-ms431dw",
+  "adam": "26SYMV018767030",
+  "net": 215,
+  "note": {
+   "el": "Το ΚΗΜΔΗΣ γράφει 460 € ανά τεμάχιο χωρίς ΦΠΑ, μαζί με τόνερ 20.000 σελίδων (175 €) και τριετή εγγύηση (70 €). Εδώ φαίνεται μόνο ο εκτυπωτής.",
+   "en": "The register shows €460 each before VAT, which also covers a 20,000-page toner (€175) and a three-year warranty (€70). Only the printer is shown here."
+  }
+ },
+ {
+  "product": "lexmark-ms823dn",
+  "adam": "26SYMV019681965",
+  "net": 540,
+  "note": {
+   "el": "Το ΚΗΜΔΗΣ γράφει 1.000 € ανά τεμάχιο χωρίς ΦΠΑ, μαζί με τόνερ 55.000 σελίδων (260 €) και τριετή εγγύηση (200 €). Εδώ φαίνεται μόνο ο εκτυπωτής.",
+   "en": "The register shows €1,000 each before VAT, which also covers a 55,000-page toner (€260) and a three-year warranty (€200). Only the printer is shown here."
+  }
+ },
+ {
+  "product": "dell-u2725qe",
+  "adam": "26SYMV019443730",
+  "net": 625
+ },
+ {
+  "product": "tab-a11",
+  "adam": "26SYMV020226599",
+  "net": 149
+ },
+ {
+  "product": "canon-cexv49",
+  "adam": "26SYMV018453154",
+  "net": 60.51
+ },
+ {
+  "product": "hp-937",
+  "adam": "26SYMV018453154",
+  "net": 31.8067
+ },
+ {
+  "product": "samsung-s27hg402",
+  "adam": "26SYMV020204955",
+  "net": 171.6
+ },
+ {
+  "product": "lenovo-loq32",
+  "adam": "26SYMV020135922",
+  "net": 174
+ },
+ {
+  "product": "hp-omen16",
+  "adam": "26SYMV018837615",
+  "net": 3000,
+  "note": {
+   "el": "Η σύμβαση γράφει «Laptop Omen» και συνολική αξία 3.000 € χωρίς ΦΠΑ. Το ακριβές μοντέλο προέρχεται από το ΚΗΜΔΗΣ.",
+   "en": "The contract says “Laptop Omen” and €3,000 before VAT in total. The exact model comes from the register."
+  }
+ },
+ {
+  "product": "asus-fa608um",
+  "adam": "26SYMV018706124",
+  "net": 1070,
+  "note": {
+   "el": "Η σύμβαση ονομάζει το μοντέλο και δίνει μόνο το σύνολο για όλα τα είδη. Η τιμή του φορητού προέρχεται από το ΚΗΜΔΗΣ, όπου οι γραμμές αθροίζουν στο ίδιο σύνολο.",
+   "en": "The contract names the model and gives only a total for all items. The laptop's own price comes from the register, whose lines add up to that total."
+  }
+ },
+ {
+  "product": "ac-12000",
+  "adam": "26SYMV019669073",
+  "net": 239.35,
+  "note": {
+   "el": "Το ΚΗΜΔΗΣ γράφει AUX Q Plus. Η υπογεγραμμένη σύμβαση γράφει Nuvelle Cirrus 12.000 BTU.",
+   "en": "The register says AUX Q Plus. The signed contract says Nuvelle Cirrus 12,000 BTU."
+  }
+ },
+ {
+  "product": "paper-a4",
+  "adam": "26SYMV020538885",
+  "net": 1.99,
+  "pack": 5,
+  "note": {
+   "el": "Η τιμή της σύμβασης, 9,95 €, είναι για πακέτο πέντε δεσμίδων.",
+   "en": "The contract price of €9.95 is for a pack of five reams."
+  }
+ },
+ {
+  "product": "sony-mdr7506",
+  "adam": "26SYMV018618482",
+  "net": 220,
+  "note": {
+   "el": "Η τιμή μονάδας είναι από τον πίνακα της αρχικής σύμβασης 25SYMV017637169.",
+   "en": "The unit price is from the table in the original contract, 25SYMV017637169."
+  }
+ },
+ {
+  "product": "mx-keys-biz",
+  "adam": "26SYMV018618482",
+  "net": 115,
+  "note": {
+   "el": "Η τιμή μονάδας είναι από τον πίνακα της αρχικής σύμβασης 25SYMV017637169.",
+   "en": "The unit price is from the table in the original contract, 25SYMV017637169."
+  }
+ },
+ {
+  "product": "iphone17pm",
+  "adam": "26SYMV018618482",
+  "net": 1321.92,
+  "note": {
+   "el": "Η αρχική σύμβαση 25SYMV017637169 προέβλεπε iPhone 15 Pro Max στην ίδια τιμή. Η τροποποίηση το άλλαξε σε iPhone 17 Pro Max 512GB.",
+   "en": "The original contract, 25SYMV017637169, was for an iPhone 15 Pro Max at the same price. An amendment changed it to an iPhone 17 Pro Max 512GB."
+  }
+ }
+]

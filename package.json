@@ -1,0 +1,21 @@
+{
+  "name": "poso-kostizei",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --no-warnings pipeline/serve.mjs",
+    "import": "node --no-warnings pipeline/kimdis-import.mjs --years=2 && node --no-warnings pipeline/diavgeia-import.mjs --years=2 && npm run build",
+    "build": "node --no-warnings pipeline/build.mjs && node --no-warnings pipeline/shards.mjs",
+    "claude": "node --no-warnings pipeline/auto.mjs",
+    "retail": "node pipeline/retail.mjs",
+    "test": "node --no-warnings --test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "description": "Greek State purchase prices beside shop prices"
+}
