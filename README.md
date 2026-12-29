@@ -76,7 +76,7 @@ Diavgeia publishes totals and PDFs, and KIMDIS publishes quantity and value per 
 
 ## Hosting
 
-The page is a static site, served by GitHub Pages from the `gh-pages` branch: https://stillbadatlinux.github.io/PosoKostizei/
+The page is a static site, served by GitHub Pages from the `gh-pages` branch: https://posokostizei.gr/
 
 ```bash
 npm run deploy
