@@ -4,6 +4,7 @@ import * as L from './lines.js';
 import { connect } from './hosted.js';
 import { PHOTOS } from './photos.js';
 import { mascot } from './mascot.js';
+import { COST, CHECKED, sum } from './cost.js';
 import { SUBS, picture, catPicture, photo, sub, size } from './shelf.js';
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const S = { lang: store.get('lang', 'el'), q: '', sort: 'n', lists: null, cur: 0, f: { sub: '', shop: '', side: '' }, all: false, per: true, hist: false, lq: '', lines: null, job: null, out: null };
@@ -56,7 +57,12 @@ function home() {
   const n = c => D.products.filter(p => p.cat === c).length, solid = D.products.filter(p => p.ref && p.gov.n > 2), row = (title, l, href) => (l.length ? `<section class="sec row"><div class="wrap"><div class="head"><h2>${title}</h2><a href="${href}">${t().see}</a></div><div class="grid">${l.slice(0, 6).map(card).join('')}</div></div></section>` : '');
   return `<section class="sec"><div class="wrap"><div class="intro greet"><div><h1>${t().h1}</h1><p>${t().lead} <strong>${t().indep}</strong></p></div><div class="hey"><p>${t().hiM}</p>${mascot('hi')}</div></div>
   <h2 id="ch">${t().cats} <span class="mute">${t().products(D.products.length)}</span></h2><ul class="cats" aria-labelledby="ch">${Object.keys(CATS).filter(n).map(c => `<li><a href="#c-${c}">${catPicture(c)}<strong>${CATS[c][S.lang]}</strong><small>${t().products(n(c))}</small></a></li>`).join('')}</ul></div></section>
-  ${row(t().bigUp, solid.filter(p => diff(p) > 0).sort(SORT.up), '#all=up')}${row(t().bigDown, solid.filter(p => diff(p) < 0).sort(SORT.down), '#all=down')}`;
+  ${row(t().bigUp, solid.filter(p => diff(p) > 0).sort(SORT.up), '#all=up')}${row(t().bigDown, solid.filter(p => diff(p) < 0).sort(SORT.down), '#all=down')}${poso()}`;
+}
+function poso() {
+  const all = sum(() => true), ad = sum(x => x.ad), eur0 = n => new Intl.NumberFormat(loc(), { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n), part = (k, n, name) => `<li class="${k}"><i></i>${name} <b class="num">${eur0(n)}</b></li>`;
+  return `<section class="sec row" id="posokanei"><div class="wrap"><div class="panel poso"><div class="sum"><h2>${t().pkT}</h2><p class="big num"><small>${t().pkUp}</small> ${eur0(all)}</p><p>${t().pkAll}</p><div class="split" aria-hidden="true"><span class="ad" style="flex:${ad}"></span><span style="flex:${all - ad}"></span></div><ul class="key">${part('ad', ad, t().pkAd)}${part('', all - ad, t().pkApp)}</ul></div>
+  <div><ul class="costs">${COST.map(x => { const [n, d] = x[S.lang]; return `<li><div><strong>${n}</strong><p>${d}${x.date ? `, ${day(x.date)}` : ''}. <a href="${x.ada ? `https://diavgeia.gov.gr/decision/view/${encodeURIComponent(x.ada)}` : url(x.url)}">${x.ada ? t().pkSrc : x.source}</a></p></div><b class="num">${x.max ? `<small>${t().pkUp}</small> ` : ''}${eur0(x.eur)}</b></li>`; }).join('')}</ul><p class="mute">${t().pkNote(day(CHECKED))}</p></div></div></div></section>`;
 }
 const out = p => ['Skroutz|https://www.skroutz.gr/search?keyphrase=', 'BestPrice|https://www.bestprice.gr/search?q='].map(x => { const [n, u] = x.split('|'); return `<a href="${u}${encodeURIComponent(p.q)}">${n}</a>`; }).join(', ');
 const canAsk = () => (api?.key) || (hosted?.shops && hosted.web);

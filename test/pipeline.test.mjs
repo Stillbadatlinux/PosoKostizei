@@ -45,3 +45,9 @@ test('lines that name a person stay out of the public search', () => {
   for (const s of ['Φάρμακα για ασθενή', 'Σύμβαση με τον κ. Αθανάσιο Μπίζο', 'ΠΕΤΡΕΛΑΙΟ ΚΕΣΚΙΝΟΓΛΟΥ ΙΩΑΝΝΗΣ', 'ΕΙΔΗ ΚΑΘΑΡΙΟΤΗΤΑΣ ΣΚΑΜΑΓΚΑΣ ΜΙΧΑΗΛ', 'τηλ. 6912345678', 'a@b.gr']) assert.equal(personal(s), true, s);
   for (const s of ['Πέτρα Πηλίου', 'Άδεια για ένα χρήστη', 'Αποστολή αντισηπτικού', 'ΔΗΜΟΣ ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ', 'Προμήθεια για τον ΚΑ 70-6643', 'Χαρτί Α4 80 γρ.']) assert.equal(personal(s), false, s);
 });
+
+test('PosoKanei cost: totals add up and every line has a source', async () => {
+  const { COST, sum } = await import('../site/cost.js');
+  assert.equal(sum(x => x.ad), 4571476); assert.equal(sum(() => true), 5041808); assert.equal(Math.round(370000 * 1.24), COST.find(x => x.max).eur);
+  for (const x of COST) assert.ok((x.ada || /^https:/.test(x.url)) && x.el.length === 2 && x.en.length === 2);
+});
