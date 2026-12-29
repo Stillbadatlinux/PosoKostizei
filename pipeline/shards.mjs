@@ -1,13 +1,19 @@
 // Every imported line as small static files, so the page can search the whole register without a server.
 //   site/lines/i-X.json  words starting with X → line numbers (as differences, newest first)
-//   site/lines/N.json    1,500 lines each
+//   site/lines/N.json    3,000 lines each
 import fs from 'node:fs';
 import { open } from './db.mjs';
 import { latin } from './text.mjs';
 import { round } from './prices.mjs';
 const DIR = 'site/lines', SIZE = 3000;
-// Free text can mention a person, usually a patient. Those lines stay in the database and are not put on the page.
-export const personal = s => /ΑΣΘΕΝ|ΑΜΚΑ|Α\.?Μ\.?Κ\.?Α|ΑΦΜ|Α\.Φ\.Μ|ΔΙΚΑΙΟΥΧΟ[ΣΥ] |ΚΥΡΙΟΥ |(^|\s)(ΤΟΥ|ΤΗΣ) Κ(ΟΥ|ΑΣ|\.)|\d{9,}|@|69\d{8}/.test(String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase());
+// Free text can mention a person: a patient, a tradesman, a private client. Those lines stay in the database and are not put on the page.
+const plain = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase();
+const FIRST = '(?:ΓΕΩΡΓΙ|ΙΩΑΝΝ|ΔΗΜΗΤΡΙ|ΚΩΝΣΤΑΝΤΙΝ|ΝΙΚΟΛΑ|ΠΑΝΑΓΙΩΤ|ΑΘΑΝΑΣΙ|ΒΑΣΙΛΕΙ|ΒΑΣΙΛΙΚ|ΕΥΑΓΓΕΛ|ΑΝΑΣΤΑΣΙ|ΑΝΤΩΝΙ|ΕΜΜΑΝΟΥΗΛ|ΘΕΟΔΩΡ|ΣΤΥΛΙΑΝ|ΑΛΕΞΑΝΔΡ|ΧΑΡΑΛΑΜΠ|ΕΛΕΝ|ΑΙΚΑΤΕΡΙΝ|ΜΑΡΙ|ΣΩΤΗΡΙ|ΚΥΡΙΑΚ)(?:ΟΣ|ΟΥ|ΗΣ|Η|ΑΣ|Α|Ο)|ΜΙΧΑΗΛ|ΣΠΥΡΙΔΩΝ(?:ΑΣ|Α|ΟΣ)?|ΑΝΔΡΕΑΣ?|ΗΛΙΑΣ|(?:ΧΡΗΣΤ|ΠΕΤΡ|ΑΠΟΣΤΟΛ)(?:ΟΣ|ΟΥ)';
+// A first name next to another capitalised word, unless it is a saint, a place, a street or an institution.
+const NAMED = new RegExp(`(?<!\\p{L})(?:${FIRST})(?!\\p{L})`, 'gu');
+const PLACE = /(ΑΓ|ΑΓΙ\p{L}*|ΔΗΜ\p{L}*|Δ|Κ|Τ|ΔΕ|ΤΚ|ΔΚ|Ν|ΝΟΣ\p{L}*|ΓΝ\p{L}*|ΟΔΟ\p{L}*|ΣΧΟΛ\p{L}*|ΙΕΡ\p{L}*|ΝΑΟ\p{L}*|ΚΟΙΝΟΤ\p{L}*|ΟΙΚΙΣΜ\p{L}*|ΠΛΑΤΕΙ\p{L}*|ΙΔΡΥΜ\p{L}*|ΜΟΥΣΕΙ\p{L}*|ΛΙΜ\p{L}*|ΝΗΣ\p{L}*)$/u;
+const named = s => [...s.matchAll(NAMED)].some(m => { const w = s.slice(0, m.index).match(/\p{L}+/gu)?.slice(-2) || []; return !w.some(x => PLACE.test(x)) && /\p{L}{4,}/u.test(s.slice(0, m.index).slice(-14) + s.slice(m.index + m[0].length, m.index + m[0].length + 14)); });
+export const personal = s => { const p = plain(s); return /ΑΣΘΕΝ|ΑΜΚΑ|Α\.?Μ\.?Κ\.?Α|ΑΦΜ|Α\.Φ\.Μ|ΔΙΚΑΙΟΥΧΟ[ΣΥ] |ΚΥΡΙΟΥ |(^|\s)(ΤΟΥ|ΤΗΣ|ΤΟΝ|ΤΗΝ|ΣΤΟΝ|ΣΤΗΝ) Κ(ΟΥ|ΑΣ|\.)(?=\s|$)|\d{9,}|@|69\d{8}/.test(p) || named(p); };
 export const words = s => [...new Set(latin(s).match(/[\p{L}\p{N}]{2,}/gu) || [])].map(w => w.slice(0, 14));
 export function shards(rows) {
   const files = {}, index = {}; let n = 0, orgs = [], part = [];

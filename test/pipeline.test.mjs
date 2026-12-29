@@ -1,4 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+import { personal } from '../pipeline/shards.mjs';
 import { unitLines, quantile, isCompany } from '../pipeline/prices.mjs';
 import { latin, models } from '../pipeline/text.mjs';
 import { parseRobots } from '../pipeline/http.mjs';
@@ -38,4 +39,9 @@ test('retail JSON-LD, Greek price format and manual csv', () => {
 test('build joins purchases with shop prices and keeps the sources', () => {
   const d = build({ catalog, contracts: [{ ...c(350, line(100, 350, 'ΧΑΡΤΙ Α4 80ΓΡ')), referenceNumber: '26SYMV000000001', contractRelatedADA: { number3: '9ΒΗ6Ω96-6Ψ8, 95ΟΣΩ96-ΦΚΦ' }, organization: { value: 'ΔΗΜΟΣ ΔΟΚΙΜΗΣ' }, contractSignedDate: '2026-11-02' }], retail: [{ product: 'paper-a4', store: 'S', title: 'T', price: 4, url: 'https://e.gr', at: '2026-12-01' }] });
   assert.equal(d.products.length, 1); assert.equal(d.products[0].gov.mid, 4.34); assert.equal(d.products[0].buys[0].ada.length, 2); assert.equal(d.products[0].retail[0].price, 4);
+});
+
+test('lines that name a person stay out of the public search', () => {
+  for (const s of ['Φάρμακα για ασθενή', 'Σύμβαση με τον κ. Αθανάσιο Μπίζο', 'ΠΕΤΡΕΛΑΙΟ ΚΕΣΚΙΝΟΓΛΟΥ ΙΩΑΝΝΗΣ', 'ΕΙΔΗ ΚΑΘΑΡΙΟΤΗΤΑΣ ΣΚΑΜΑΓΚΑΣ ΜΙΧΑΗΛ', 'τηλ. 6912345678', 'a@b.gr']) assert.equal(personal(s), true, s);
+  for (const s of ['Πέτρα Πηλίου', 'Άδεια για ένα χρήστη', 'Αποστολή αντισηπτικού', 'ΔΗΜΟΣ ΑΓΙΟΥ ΝΙΚΟΛΑΟΥ', 'Προμήθεια για τον ΚΑ 70-6643', 'Χαρτί Α4 80 γρ.']) assert.equal(personal(s), false, s);
 });

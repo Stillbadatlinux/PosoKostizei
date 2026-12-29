@@ -12,7 +12,8 @@
     "build": "node --no-warnings pipeline/build.mjs && node --no-warnings pipeline/shards.mjs",
     "claude": "node --no-warnings pipeline/auto.mjs",
     "retail": "node pipeline/retail.mjs",
-    "test": "node --no-warnings --test"
+    "test": "node --no-warnings --test",
+    "deploy": "node pipeline/deploy.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0"
