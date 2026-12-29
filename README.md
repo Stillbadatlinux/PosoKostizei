@@ -82,4 +82,4 @@ The page is a static site, served by GitHub Pages from the `gh-pages` branch: ht
 npm run deploy
 ```
 
-This uploads `site/` with its data, replacing the previous upload. Adding products with Claude works only on your own computer, with `npm start`: a public page can't keep an API key secret.
+This uploads `site/` with its data, replacing the previous upload. To serve it from your own domain, add `-- --domain=example.gr` once; later deploys keep it. Adding products with Claude works only on your own computer, with `npm start`: a public page can't keep an API key secret.
