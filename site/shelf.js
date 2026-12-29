@@ -1,4 +1,6 @@
-// How products are shelved: subcategory, picture and the size behind a price per litre or kilo. Pictures are drawn here, not taken from shops.
+// How products are shelved: subcategory, picture and the size behind a price per litre or kilo.
+// Photos are openly licensed and credited in photos.js. A product without one gets a drawing from here; shop photos are never used.
+import { PHOTOS } from './photos.js';
 export const SUBS = {
   dairy: { cat: 'food', el: 'Γαλακτοκομικά και αυγά', en: 'Dairy and eggs' }, produce: { cat: 'food', el: 'Φρούτα και λαχανικά', en: 'Fruit and vegetables' }, meat: { cat: 'food', el: 'Κρέας και πουλερικά', en: 'Meat and poultry' },
   dry: { cat: 'food', el: 'Ζυμαρικά, ρύζι, όσπρια', en: 'Pasta, rice, pulses' }, pantry: { cat: 'food', el: 'Λάδι, ζάχαρη, αλεύρι', en: 'Oil, sugar, flour' },
@@ -56,7 +58,10 @@ const AT = { // id: [picture, subcategory, size, unit of the size]
 };
 const CAT = { food: 'food', office: 'paper', computers: 'laptop', printing: 'printer', home: 'ac', cleaning: 'dish', fuel: 'fuel', other: 'box' }, own = (o, k) => (Object.hasOwn(o, k) ? o[k] : undefined);
 const svg = a => `<svg viewBox="0 0 120 120" aria-hidden="true">${shadow}${ART[a]}</svg>`;
-export const picture = p => svg(own(AT, p.id)?.[0] || (p.cat === 'food' ? 'food' : 'box')), catPicture = c => svg(own(CAT, c) || 'box');
+/** { by, licence, terms, source, like } of a product's photo. `like` means a similar product, not this exact model. */
+export const photo = id => own(PHOTOS, id);
+const img = id => `<img src="photos/${id}.webp" alt="" loading="lazy" decoding="async" width="480" height="480">`;
+export const picture = p => (photo(p.id) ? img(p.id) : svg(own(AT, p.id)?.[0] || (p.cat === 'food' ? 'food' : 'box'))), catPicture = c => (photo(`cat-${c}`) ? img(`cat-${c}`) : svg(own(CAT, c) || 'box'));
 export const sub = p => own(AT, p.id)?.[1] || null;
 /** [size, unit] when a price per litre or kilo says something the price itself does not. */
 export const size = p => { const a = own(AT, p.id); return a?.[2] > 1 ? [a[2], a[3]] : null; };

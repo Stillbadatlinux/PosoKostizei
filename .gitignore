@@ -1,6 +1,6 @@
 node_modules/
 data/raw/
-site/lines/
+site/lines
 site/data.json
 .env
 .env.*

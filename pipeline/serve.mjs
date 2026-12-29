@@ -12,7 +12,7 @@ import { load } from './auto.mjs';
 import { explain } from './claude.mjs';
 import { round } from './prices.mjs';
 const PORT = +process.env.PORT || 8080, SITE = path.resolve('site'), ENV = '.env', SETTINGS = 'data/settings.json';
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.webp': 'image/webp' };
 const MODELS = ['claude-opus-5-6', 'claude-sonnet-5-6', 'claude-haiku-5-5'];
 
 export const settings = () => ({ auto: false, budget: 1, model: MODELS[0], ...(fs.existsSync(SETTINGS) ? JSON.parse(fs.readFileSync(SETTINGS, 'utf8')) : {}) });
