@@ -146,5 +146,61 @@ export const PHOTOS = {
   "terms": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:80_GSM_A4_PAPER.jpg",
   "like": true
+ },
+ "monitor-24": {
+  "by": "Zzubnik",
+  "licence": "Public domain",
+  "terms": "https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg",
+  "like": true
+ },
+ "monitor-27": {
+  "by": "Zzubnik",
+  "licence": "Public domain",
+  "terms": "https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg",
+  "like": true
+ },
+ "cat-computers": {
+  "by": "Zzubnik",
+  "licence": "Public domain",
+  "terms": "https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Computer_monitor.jpg",
+  "like": true
+ },
+ "hdd-ext-2tb": {
+  "by": "Hayden Schiff",
+  "licence": "CC BY 4.0",
+  "terms": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Seagate_SRD0NF1_portable_hard_drive_HS1.jpg",
+  "like": true
+ },
+ "dish-4": {
+  "by": "Eladkrauz",
+  "licence": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dish-soap.jpg",
+  "like": true
+ },
+ "cat-cleaning": {
+  "by": "Eladkrauz",
+  "licence": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dish-soap.jpg",
+  "like": true
+ },
+ "pasta": {
+  "by": "Leonard J. DeFrancisci",
+  "licence": "CC BY-SA 3.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Costa_Pasta_spaghetti_01.jpg",
+  "like": true
+ },
+ "lentils": {
+  "by": "Justinc",
+  "licence": "CC BY-SA 2.5",
+  "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:3_types_of_lentil.png",
+  "like": false
  }
 };
