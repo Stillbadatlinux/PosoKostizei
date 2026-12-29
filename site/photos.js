@@ -202,5 +202,26 @@ export const PHOTOS = {
   "terms": "https://creativecommons.org/licenses/by-sa/2.5",
   "source": "https://commons.wikimedia.org/wiki/File:3_types_of_lentil.png",
   "like": false
+ },
+ "beans": {
+  "by": "Heather Kennedy from Atlanta, US",
+  "licence": "CC BY 2.0",
+  "terms": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:White_beans.jpg",
+  "like": false
+ },
+ "ac-12000": {
+  "by": "Chachahua8",
+  "licence": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aire_acondicionado_tipo_Split.jpg",
+  "like": true
+ },
+ "cat-home": {
+  "by": "Chachahua8",
+  "licence": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aire_acondicionado_tipo_Split.jpg",
+  "like": true
  }
 };
