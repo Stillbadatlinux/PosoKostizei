@@ -28,7 +28,7 @@ ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.co
 
 ## What the page does
 
-Each product shows the State's price beside every shop's, cheapest first. There are categories with filters, up to five shopping lists with a total per shop, a search over every imported contract line, and links to the contract and its Diavgeia decision. Product photos are openly licensed and credited in `site/photos.js`; products without one get a drawing from `site/shelf.js`. The mascot, Κοστούλης, is drawn in `site/mascot.js`; `npm run logo` writes the logo from the same drawing.
+Each product shows the State's price beside every shop's, cheapest first. There are categories with filters, up to five shopping lists with a total per shop, a search over every imported contract line, and links to the contract and its Diavgeia decision. Product photos are openly licensed and credited in `site/photos.js`; products without one get a drawing from `site/shelf.js`. The mascot, Κοστούλης, is drawn in `site/mascot.js`; `npm run mascot` renders its fur, the logo and the tab icon (needs Playwright).
 
 ## Adding and updating
 

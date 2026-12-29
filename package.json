@@ -13,7 +13,7 @@
     "claude": "node --no-warnings pipeline/auto.mjs",
     "retail": "node pipeline/retail.mjs",
     "test": "node --no-warnings --test",
-    "logo": "node -e \"import('./site/mascot.js').then(m => fs.writeFileSync('site/logo.svg', m.logo()))\"",
+    "mascot": "node tools/fur.mjs",
     "deploy": "node pipeline/deploy.mjs"
   },
   "dependencies": {
