@@ -244,5 +244,54 @@ export const PHOTOS = {
   "terms": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Aire_acondicionado_tipo_Split.jpg",
   "like": true
+ },
+ "lemons": {
+  "by": "Marcus Klasson, Grocery Store Dataset",
+  "licence": "MIT",
+  "terms": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/LICENSE",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/dataset/train/Fruit/Lemon/Lemon_009.jpg",
+  "like": false
+ },
+ "mandarins": {
+  "by": "Marcus Klasson, Grocery Store Dataset",
+  "licence": "MIT",
+  "terms": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/LICENSE",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/dataset/train/Fruit/Satsumas/Satsumas_042.jpg",
+  "like": false
+ },
+ "pears": {
+  "by": "Marcus Klasson, Grocery Store Dataset",
+  "licence": "MIT",
+  "terms": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/LICENSE",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/dataset/train/Fruit/Pear/Conference/Conference_018.jpg",
+  "like": false
+ },
+ "aubergines": {
+  "by": "Marcus Klasson, Grocery Store Dataset",
+  "licence": "MIT",
+  "terms": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/LICENSE",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/dataset/train/Vegetables/Aubergine/Aubergine_001.jpg",
+  "like": false
+ },
+ "courgettes": {
+  "by": "Marcus Klasson, Grocery Store Dataset",
+  "licence": "MIT",
+  "terms": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/LICENSE",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/dataset/train/Vegetables/Zucchini/Zucchini_006.jpg",
+  "like": false
+ },
+ "carrots": {
+  "by": "Marcus Klasson, Grocery Store Dataset",
+  "licence": "MIT",
+  "terms": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/LICENSE",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/dataset/train/Vegetables/Carrots/Carrots_034.jpg",
+  "like": false
+ },
+ "peppers": {
+  "by": "Marcus Klasson, Grocery Store Dataset",
+  "licence": "MIT",
+  "terms": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/LICENSE",
+  "source": "https://github.com/marcusklasson/GroceryStoreDataset/blob/master/dataset/train/Vegetables/Pepper/Green-Bell-Pepper/Green-Bell-Pepper_026.jpg",
+  "like": false
  }
 };
