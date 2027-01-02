@@ -4,7 +4,7 @@ import { unitLines, quantile, isCompany } from '../pipeline/prices.mjs';
 import { latin, models } from '../pipeline/text.mjs';
 import { parseRobots } from '../pipeline/http.mjs';
 import { fromJsonLd, parseManual } from '../pipeline/retail.mjs';
-import { build, match } from '../pipeline/build.mjs';
+import { build, match, nearest } from '../pipeline/build.mjs';
 const catalog = JSON.parse(fs.readFileSync(new URL('../catalog.json', import.meta.url)));
 const P = id => catalog.products.find(p => p.id === id);
 const line = (quantity, costWithoutVAT, shortDescription = 'x') => ({ quantity, costWithoutVAT, shortDescription });
@@ -50,4 +50,20 @@ test('PosoKanei cost: totals add up and every line has a source', async () => {
   const { COST, sum } = await import('../site/cost.js');
   assert.equal(sum(x => x.ad), 4571476); assert.equal(sum(() => true), 5041808); assert.equal(Math.round(370000 * 1.24), COST.find(x => x.max).eur);
   for (const x of COST) assert.ok((x.ada || /^https:/.test(x.url)) && x.el.length === 2 && x.en.length === 2);
+});
+test('fuel counts only from its start date, and wrong goods stay out', () => {
+  const l = { desc: 'ΠΕΤΡΕΛΑΙΟ ΘΕΡΜΑΝΣΗΣ', unit: 'Λίτρο', net: 1.2, qty: 1000 };
+  assert.ok(match(P('heating-oil'), { ...l, date: '2026-11-02' })); assert.equal(match(P('heating-oil'), { ...l, date: '2025-11-02' }), null); assert.equal(match(P('heating-oil'), l), null);
+  const x = (id, desc, net, unit = 'Τεμάχιο') => match(P(id), { desc, net, qty: 1, unit });
+  assert.ok(x('mouse', 'Ποντίκι Η/Υ', 10)); assert.equal(x('mouse', 'ΜΟΣΧΑΡΙ ΠΟΝΤΙΚΙ', 14), null); assert.ok(x('ac-9000', 'Κλιματιστικό 9.000 btu', 400)); assert.equal(x('ac-9000', 'Κλιματιστικό 9.000 btu με εγκατάσταση', 400), null);
+});
+test('fuel is set against the pump price nearest each contract', () => {
+  const shops = [{ at: '2026-10-15', price: 1.5 }, { at: '2026-12-15', price: 1.2 }, { at: '2026-12-20', price: 1.1 }], at = (...d) => d.map(d => ({ d }));
+  assert.equal(nearest(at('2026-10-02', '2026-10-20', '2026-12-16'), shops), 1.5); assert.equal(nearest(at('2026-12-14'), shops), 1.2);
+});
+test('every product has a picture of its own, CPV codes and at least one shop price', async () => {
+  const { sub, picture } = await import('../site/shelf.js'), retail = parseManual(fs.readFileSync(new URL('../data/retail-manual.csv', import.meta.url), 'utf8'));
+  assert.equal(new Set(catalog.products.map(p => p.id)).size, catalog.products.length);
+  const plain = [picture({ id: '-', cat: 'food' }), picture({ id: '-', cat: 'x' })];
+  for (const p of catalog.products) { assert.ok(p.cpv.length, p.id); assert.ok(p.cat === 'fuel' || sub(p), p.id); assert.ok(!plain.includes(picture(p)), p.id); assert.ok(retail.some(r => r.product === p.id), p.id); }
 });

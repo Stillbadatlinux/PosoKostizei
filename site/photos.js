@@ -223,5 +223,26 @@ export const PHOTOS = {
   "terms": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Aire_acondicionado_tipo_Split.jpg",
   "like": true
+ },
+ "ac-9000": {
+  "by": "Chachahua8",
+  "licence": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aire_acondicionado_tipo_Split.jpg",
+  "like": true
+ },
+ "ac-18000": {
+  "by": "Chachahua8",
+  "licence": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aire_acondicionado_tipo_Split.jpg",
+  "like": true
+ },
+ "ac-24000": {
+  "by": "Chachahua8",
+  "licence": "CC BY-SA 4.0",
+  "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aire_acondicionado_tipo_Split.jpg",
+  "like": true
  }
 };

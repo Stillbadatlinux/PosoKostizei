@@ -1,6 +1,6 @@
 // Purchases + catalogue + shop prices → site/data.json
 import fs from 'node:fs';
-import { round, isCompany, vatOf } from './prices.mjs';
+import { round, isCompany, vatOf, quantile } from './prices.mjs';
 import { both, norm } from './text.mjs';
 import { flatten } from './kimdis-import.mjs';
 import { CATS, compare } from '../site/tasks.js';
@@ -11,6 +11,7 @@ const compiled = new Map();
 const re = s => compiled.get(s) || compiled.set(s, new RegExp(s)).get(s);
 export function match(product, line, t = both(line.desc)) {
   if (!product.must.every(r => re(r).test(t)) || (product.not || []).some(r => re(r).test(t))) return null;
+  if (product.since && !(line.date >= product.since)) return null; // fuel prices move, so only contracts from the same months as the pump prices count
   if (product.len && line.desc.length > product.len) return null; // a long description usually lists several things
   // Goods sold by weight need a line that is priced per kilo, or that names the pack.
   if (product.by && !(re(product.by.unit).test(norm(line.unit)) || (product.by.desc && re(product.by.desc).test(t)))) return null;
@@ -28,6 +29,9 @@ export const rowsOf = contracts => contracts.flatMap(c => {
   return f.lines.map(l => ({ adam, date, org, supplier, ada, award, n: l[1], cpv: l[2], desc: l[3], unit: l[4], qty: l[5], net: l[6], lump: !!l[7] }));
 });
 
+const days = (a, b) => Math.abs(new Date(a) - new Date(b));
+/** Middle of the shop prices that applied around the time of each purchase. */
+export const nearest = (buys, shops) => round(quantile(buys.map(b => shops.reduce((m, s) => (days(s.at, b.d) < days(m.at, b.d) ? s : m)).price), .5));
 /**
  * `verified` holds what was read in the signed contract: { product, adam, net, pack?, note? }. It overrides the register,
  * whose lines often fold extras (toner, warranty) into one figure. `auto` holds products Claude added, with the lines it accepted.
@@ -53,6 +57,8 @@ export function build({ contracts, rows = rowsOf(contracts || []), catalog, reta
     const { id, cat, name, unit, kind, q, vat = 24, note } = p;
     const fresh = auto.retail?.[id]?.prices, shops = (fresh?.length ? fresh : retail.filter(r => r.product === id)).map(({ product, ...r }) => r);
     const { held, ...c } = compare(kind, buys[id], shops); withheld += held;
+    // A price that moves week by week: each contract is set against the shop price nearest its own date.
+    if (p.since && shops.length) c.ref = nearest(c.buys, shops);
     return { id, cat, name, unit, kind, q, vat, note, ...(p.auto && { auto: true }), low: p.low ?? p.range?.[0], high: p.high ?? p.range?.[1], ...c };
   }).filter(p => p.gov.n);
   return { generatedAt: new Date().toISOString(), period, stats, checks: { withheld }, categories: CATS, products };
