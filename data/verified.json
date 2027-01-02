@@ -110,5 +110,32 @@
    "el": "Η αρχική σύμβαση 25SYMV017637169 προέβλεπε iPhone 15 Pro Max στην ίδια τιμή. Η τροποποίηση το άλλαξε σε iPhone 17 Pro Max 512GB.",
    "en": "The original contract, 25SYMV017637169, was for an iPhone 15 Pro Max at the same price. An amendment changed it to an iPhone 17 Pro Max 512GB."
   }
+ },
+ {
+  "product": "office-hb-2024",
+  "adam": "25SYMV017581762",
+  "net": 230,
+  "note": {
+   "el": "Η σύμβαση γράφει την ίδια έκδοση.",
+   "en": "The contract names the same edition."
+  }
+ },
+ {
+  "product": "office-hb-2024",
+  "adam": "25SYMV017994387",
+  "net": 229,
+  "note": {
+   "el": "Η σύμβαση γράφει ότι περιλαμβάνεται και η εγκατάσταση.",
+   "en": "The contract says installation is included."
+  }
+ },
+ {
+  "product": "office-hb-2024",
+  "adam": "26SYMV018725903",
+  "net": 227,
+  "note": {
+   "el": "Η σύμβαση γράφει την ίδια έκδοση.",
+   "en": "The contract names the same edition."
+  }
  }
 ]

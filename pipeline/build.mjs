@@ -37,7 +37,7 @@ export const nearest = (buys, shops) => round(quantile(buys.map(b => shops.reduc
  * whose lines often fold extras (toner, warranty) into one figure. `auto` holds products Claude added, with the lines it accepted.
  * `decide(row)` returns the Diavgeia decisions behind a purchase.
  */
-export function build({ contracts, rows = rowsOf(contracts || []), catalog, retail = [], auto = {}, verified = [], period = {}, stats = {}, decide = r => (r.ada || '').split(' ').filter(Boolean).map(id => ({ id, t: null })) }) {
+export function build({ contracts, rows = rowsOf(contracts || []), catalog, retail = [], auto = {}, verified = [], signed = [], period = {}, stats = {}, decide = r => (r.ada || '').split(' ').filter(Boolean).map(id => ({ id, t: null })) }) {
   const all = [...verified, ...(auto.verified || [])], extra = auto.products || [], seen = (id, adam) => all.find(v => v.product === id && v.adam === adam);
   const buys = Object.fromEntries([...catalog.products, ...extra].map(p => [p.id, []])); let withheld = 0;
   const put = (p, r, m) => {
@@ -47,11 +47,15 @@ export function build({ contracts, rows = rowsOf(contracts || []), catalog, reta
   for (const r of rows) {
     const t = both(r.desc);
     for (const p of catalog.products) {
+      if (p.signed) continue;
       const m = match(p, r, t); if (!m && !(seen(p.id, r.adam) && match({ ...p, range: [0, Infinity] }, r, t))) continue;
       put(p, r, m); break; // first catalogue entry wins, so exact models are listed before general specs
     }
   }
   if (extra.length) { const at = new Map(rows.map(r => [`${r.adam} ${r.n}`, r])); for (const p of extra) for (const b of p.buys) { const r = at.get(`${b.adam} ${b.n}`); if (r) put(p, r, { net: r.net / b.per, qty: r.qty * b.per }); } }
+
+  // Vehicles and leases: the register seldom names the model, so these come only from contracts we opened and read.
+  for (const { product, ...s } of signed) buys[product].push({ d: s.date, org: s.org, sup: s.supplier, desc: s.desc, q: s.qty, net: round(s.net), gross: round(s.net * 1.24), adam: s.adam, ada: decide(s), ok: true, note: s.note });
 
   const products = [...catalog.products, ...extra].map(p => {
     const { id, cat, name, unit, kind, q, vat = 24, note } = p;
@@ -77,7 +81,7 @@ export async function buildSite(db) {
     return [...(award ? [{ ...award }] : []), ...cited.filter(x => x.id !== award?.id)].slice(0, 3);
   };
   const one = q => db.prepare(q).get(), c = one('SELECT count(*) n, min(date) a, max(date) b FROM contract'), days = one("SELECT min(key) a FROM done WHERE source='kimdis'"), dec = one('SELECT count(*) n, min(date) a, max(date) b FROM decision');
-  const d = build({ rows, catalog, auto, retail: read('data/retail.json', []), verified: read('data/verified.json', []), decide, period: { from: days.a || c.a, to: c.b },
+  const d = build({ rows, catalog, auto, retail: read('data/retail.json', []), verified: read('data/verified.json', []), signed: read('data/signed.json', []), decide, period: { from: days.a || c.a, to: c.b },
     stats: { contracts: c.n, lines: one('SELECT count(*) n FROM line').n, decisions: dec.n, decisionsFrom: dec.a, decisionsTo: dec.b, unusable: one('SELECT count(*) n FROM contract WHERE live=1 AND adam NOT IN (SELECT adam FROM line)').n } });
   fs.writeFileSync('site/data.json.tmp', JSON.stringify(d)); fs.renameSync('site/data.json.tmp', 'site/data.json'); return d;
 }

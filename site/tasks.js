@@ -2,7 +2,7 @@
 // Everything Claude returns is treated as a claim: a price without a page that was really in the search results is dropped.
 export const CATS = {
   food: { el: 'Τρόφιμα', en: 'Food' }, office: { el: 'Γραφείο', en: 'Office' }, computers: { el: 'Τεχνολογία', en: 'Tech' }, printing: { el: 'Εκτύπωση', en: 'Printing' },
-  home: { el: 'Σπίτι και συσκευές', en: 'Home and appliances' }, cleaning: { el: 'Καθαριότητα', en: 'Cleaning' }, fuel: { el: 'Καύσιμα', en: 'Fuel' }, other: { el: 'Άλλα', en: 'Other' },
+  home: { el: 'Σπίτι και συσκευές', en: 'Home and appliances' }, cleaning: { el: 'Καθαριότητα', en: 'Cleaning' }, fuel: { el: 'Καύσιμα', en: 'Fuel' }, vehicles: { el: 'Οχήματα και leasing', en: 'Vehicles and leasing' }, other: { el: 'Άλλα', en: 'Other' },
 };
 const str = { type: 'string' }, num = { type: 'number' }, two = { type: 'object', properties: { el: str, en: str }, required: ['el', 'en'], additionalProperties: false };
 const obj = properties => ({ type: 'object', properties, required: Object.keys(properties), additionalProperties: false }), list = items => ({ type: 'array', items });

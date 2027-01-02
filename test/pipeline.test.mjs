@@ -67,3 +67,11 @@ test('every product has a picture of its own, CPV codes and at least one shop pr
   const plain = [picture({ id: '-', cat: 'food' }), picture({ id: '-', cat: 'x' })];
   for (const p of catalog.products) { assert.ok(p.cpv.length, p.id); assert.ok(p.cat === 'fuel' || sub(p), p.id); assert.ok(!plain.includes(picture(p)), p.id); assert.ok(retail.some(r => r.product === p.id), p.id); }
 });
+test('vehicles and leases come only from contracts that were opened and read', () => {
+  const signed = JSON.parse(fs.readFileSync(new URL('../data/signed.json', import.meta.url), 'utf8')), own = catalog.products.filter(p => p.signed);
+  assert.deepEqual([...new Set(signed.map(s => s.product))].sort(), own.map(p => p.id).sort());
+  for (const s of signed) { const p = own.find(p => p.id === s.product), gross = s.net * 1.24; assert.match(s.adam, /^\d\dSYMV\d+$/); assert.ok(s.qty > 0 && s.note.el && s.note.en); assert.ok(gross >= p.range[0] && gross <= p.range[1], s.adam); }
+  const p = { id: 'car', cat: 'vehicles', kind: 'exact', signed: true, name: { el: 'Α', en: 'A' }, unit: { el: 'όχημα', en: 'vehicle' }, vat: 24 }, s = { product: 'car', adam: '26SYMV1', date: '2026-05-01', org: 'Δήμος', supplier: null, ada: 'ΑΒΓ', desc: 'Αυτοκίνητο', qty: 2, net: 10000, note: { el: 'α', en: 'a' } };
+  const row = { adam: '26SYMV9', n: 0, date: '2026-05-01', org: 'Δήμος', desc: 'Αυτοκίνητο', unit: 'Τεμάχιο', qty: 1, net: 9000 }, [x] = build({ rows: [row], catalog: { products: [p] }, signed: [s], retail: [{ product: 'car', store: 'Α', price: 12000, at: '2026-05-01' }] }).products;
+  assert.equal(x.gov.n, 1); assert.equal(x.gov.mid, 12400); assert.equal(x.ref, 12000); assert.deepEqual(x.buys[0].ada, [{ id: 'ΑΒΓ', t: null }]);
+});

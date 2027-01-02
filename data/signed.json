@@ -1,0 +1,210 @@
+[
+ {
+  "product": "c3-turbo-plus",
+  "adam": "26SYMV020362732",
+  "date": "2026-12-04",
+  "org": "ΠΕΡΙΦΕΡΕΙΑ ΑΝΑΤΟΛΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ - ΘΡΑΚΗΣ",
+  "supplier": "AIGLON ΑΝ. ΒΙΟΜ. ΚΑΙ ΕΜΠΟΡ. ΕΤΑΙΡΕΙΑ ΑΥΤΟΚΙΝΗΤΩΝ",
+  "ada": "9Ψ8Τ7ΛΒ-3ΟΗ",
+  "award": "26AWRD020136401",
+  "desc": "Citroën C3 Turbo 100HP Manual PLUS",
+  "qty": 40,
+  "net": 17629.3871,
+  "note": {
+   "el": "Από τον πίνακα της σύμβασης: 40 αυτοκίνητα προς 17.797 € με τέλος ταξινόμησης, πριν από τον ΦΠΑ. Περιέχει συντήρηση και εγγύηση για δύο χρόνια.",
+   "en": "From the table in the contract: 40 cars at €17,797 each with registration tax, before VAT. Includes two years of servicing and guarantee."
+  }
+ },
+ {
+  "product": "c3-electric",
+  "adam": "26SYMV020362732",
+  "date": "2026-12-04",
+  "org": "ΠΕΡΙΦΕΡΕΙΑ ΑΝΑΤΟΛΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ - ΘΡΑΚΗΣ",
+  "supplier": "AIGLON ΑΝ. ΒΙΟΜ. ΚΑΙ ΕΜΠΟΡ. ΕΤΑΙΡΕΙΑ ΑΥΤΟΚΙΝΗΤΩΝ",
+  "ada": "9Ψ8Τ7ΛΒ-3ΟΗ",
+  "award": "26AWRD020136401",
+  "desc": "Citroën C3 ηλεκτρικό 113HP Comfort Range MAX",
+  "qty": 10,
+  "net": 29600,
+  "note": {
+   "el": "Από τον πίνακα της σύμβασης: 10 αυτοκίνητα προς 29.600 € πριν από τον ΦΠΑ. Περιέχει συντήρηση και εγγύηση για δύο χρόνια.",
+   "en": "From the table in the contract: 10 cars at €29,600 each before VAT. Includes two years of servicing and guarantee."
+  }
+ },
+ {
+  "product": "c3-aircross-plus",
+  "adam": "25SYMV017727822",
+  "date": "2025-10-14",
+  "org": "6Η ΔΥΠΕ ΠΕΛΛΟΠΟΝΗΣΟΥ ΙΟΝΙΩΝ, ΗΠΕΙΡΟΥ & ΔΥΤ.ΕΛΛΑΔΑΣ",
+  "supplier": "AIGLON ΑΝΩΝΥΜΗ ΒΙΟΜΗΧΑΝΙΚΗ ΚΑΙ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ ΑΥΤΟΚΙΝΗΤΩΝ",
+  "ada": "ΨΘΣ7469ΗΔΜ-6ΞΧ",
+  "award": "25AWRD017630854",
+  "desc": "Citroën C3 Aircross 1.2 100HP PLUS",
+  "qty": 2,
+  "net": 16456.7742,
+  "note": {
+   "el": "Δύο αυτοκίνητα, 40.812,80 € με ΦΠΑ και τέλος ταξινόμησης.",
+   "en": "Two cars, €40,812.80 with VAT and registration tax."
+  }
+ },
+ {
+  "product": "vitara-gl",
+  "adam": "25SYMV017551933",
+  "date": "2025-09-15",
+  "org": "ΔΗΜΟΣ ΗΡΑΚΛΕΙΑΣ",
+  "supplier": null,
+  "ada": "ΡΠ84ΩΡΤ-ΥΩ6",
+  "award": "25AWRD017551778",
+  "desc": "Suzuki Vitara 1.4 GL mild hybrid 110PS",
+  "qty": 1,
+  "net": 16491.9355,
+  "note": {
+   "el": "20.450 € με ΦΠΑ και τέλος ταξινόμησης.",
+   "en": "€20,450 with VAT and registration tax."
+  }
+ },
+ {
+  "product": "vitara-gl",
+  "adam": "25SYMV017414317",
+  "date": "2025-08-19",
+  "org": "ΔΗΜΟΣ ΜΟΝΕΜΒΑΣΙΑΣ",
+  "supplier": "ΣΦΑΚΙΑΝΑΚΗΣ ΑΕΒΕ",
+  "ada": "60ΗΡΩΚ9-709 9ΚΓΑΩΚ9-ΤΩ9",
+  "award": "25AWRD017408960",
+  "desc": "Suzuki Vitara 1.4 GL mild hybrid 110PS",
+  "qty": 2,
+  "net": 17338.7097,
+  "note": {
+   "el": "Δύο αυτοκίνητα, 21.500 € το καθένα με ΦΠΑ και τέλος ταξινόμησης.",
+   "en": "Two cars, €21,500 each with VAT and registration tax."
+  }
+ },
+ {
+  "product": "yaris-cross-active",
+  "adam": "26SYMV020580430",
+  "date": "2026-12-31",
+  "org": "ΑΝΑΠΤΥΞΙΑΚΗ ΑΡΚΑΔΙΑΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ ΑΝΑΠΤΥΞΙΑΚΟΣ ΟΡΓΑΝΙΣΜΟΣ ΤΟΠΙΚΗΣ ΑΥΤΟΔΙΟΙΚΗΣΗΣ",
+  "supplier": "CAR OPTION Α.Ε",
+  "ada": "95ΨΡ46ΜΑΗΤ-6ΟΓ",
+  "award": "26AWRD020579939",
+  "desc": "Toyota Yaris Cross Active Plus",
+  "qty": 1,
+  "net": 20725.8065,
+  "note": {
+   "el": "25.700 € με ΦΠΑ, τέλος ταξινόμησης και πινακίδες.",
+   "en": "€25,700 with VAT, registration tax and number plates."
+  }
+ },
+ {
+  "product": "sandero-stepway",
+  "adam": "26SYMV020161146",
+  "date": "2026-11-10",
+  "org": "ΑΠΟΚΕΝΤΡΩΜΕΝΗ ΔΙΟΙΚΗΣΗ ΠΕΛΟΠΟΝΝΗΣΟΥ, ΔΥΤΙΚΗΣ ΕΛΛΑΔΑΣ ΚΑΙ ΙΟΝΙΟΥ",
+  "supplier": "AUTOCLUB ΠΑΤΡΑΣ ΜΟΝΟΠΡΟΣΩΠΗ Ι.Κ.Ε.",
+  "ada": "ΨΝΡΘΟΡ1Φ-ΔΩΔ",
+  "award": "26AWRD020155281",
+  "desc": "Dacia Sandero Stepway Extreme ECO-G 120HP",
+  "qty": 1,
+  "net": 16657.2581,
+  "note": {
+   "el": "20.655 € με ΦΠΑ και λοιπές επιβαρύνσεις.",
+   "en": "€20,655 with VAT and other charges."
+  }
+ },
+ {
+  "product": "sandero",
+  "adam": "25SYMV017300690",
+  "date": "2025-07-28",
+  "org": "ΔΗΜΟΣ ΙΣΤΙΑΙΑΣ - ΑΙΔΗΨΟΥ",
+  "supplier": "GEORGOPOULOS MOTORS Α Ε",
+  "ada": "9ΑΦΝΩΕ7-ΨΓ3",
+  "award": "25AWRD017295791",
+  "desc": "Dacia Sandero Streetway",
+  "qty": 2,
+  "net": 13379.0282,
+  "note": {
+   "el": "Δύο αυτοκίνητα για το «Βοήθεια στο Σπίτι», 33.179,99 € με ΦΠΑ.",
+   "en": "Two cars for the home-help service, €33,179.99 with VAT."
+  }
+ },
+ {
+  "product": "sandero",
+  "adam": "26SYMV019290765",
+  "date": "2026-06-23",
+  "org": "ΔΗΜΟΣ ΑΣΠΡΟΠΥΡΓΟΥ",
+  "supplier": "ALPHA AUTOTEAM AE",
+  "ada": "Ψ1ΨΨΩΨΝ-ΡΝΠ",
+  "award": "26AWRD019287555",
+  "desc": "Dacia Sandero",
+  "qty": 1,
+  "net": 14516.129,
+  "note": {
+   "el": "13.998,95 € συν ΦΠΑ και 641,30 € τέλος ταξινόμησης. Η ίδια σύμβαση έχει και ένα Duster.",
+   "en": "€13,998.95 plus VAT and €641.30 registration tax. The same contract also covers a Duster."
+  }
+ },
+ {
+  "product": "grande-panda",
+  "adam": "26SYMV019885969",
+  "date": "2026-09-30",
+  "org": "ΔΗΜΟΣ ΙΩΑΝΝΙΤΩΝ",
+  "supplier": "ΚΟΥΛΟΥΡΑΣ Α.Ε.",
+  "ada": "ΨΑ1ΔΩΕΩ-6ΑΑ",
+  "award": "26AWRD019766850",
+  "desc": "Fiat Grande Panda",
+  "qty": 5,
+  "net": 14482.7806,
+  "note": {
+   "el": "Πέντε αυτοκίνητα, 89.793,24 € με ΦΠΑ.",
+   "en": "Five cars, €89,793.24 with VAT."
+  }
+ },
+ {
+  "product": "sym-vf185",
+  "adam": "25SYMV018082577",
+  "date": "2025-11-14",
+  "org": "ΥΠΟΥΡΓΕΙΟ ΠΡΟΣΤΑΣΙΑΣ ΤΟΥ ΠΟΛΙΤΗ",
+  "supplier": "«ΓΚΟΡΓΚΟΛΗΣ Α.Ε.»",
+  "ada": null,
+  "award": "25AWRD017841682",
+  "desc": "SYM VF 185 Euro 5+",
+  "qty": 10,
+  "net": 2999.9226,
+  "note": {
+   "el": "Δέκα μοτοσικλέτες, 37.199,04 € με ΦΠΑ.",
+   "en": "Ten motorcycles, €37,199.04 with VAT."
+  }
+ },
+ {
+  "product": "lease-panda",
+  "adam": "25SYMV017517363",
+  "date": "2025-09-09",
+  "org": "ΥΠΟΥΡΓΕΙΟ ΔΙΚΑΙΟΣΥΝΗΣ",
+  "supplier": null,
+  "ada": null,
+  "award": "25AWRD017234982",
+  "desc": "Μίσθωση Fiat Panda Urban 1.0, 89 αυτοκίνητα για 36 μήνες",
+  "qty": 3204,
+  "net": 170,
+  "note": {
+   "el": "170 € συν ΦΠΑ τον μήνα για κάθε αυτοκίνητο, έως 45.000 χλμ. Περιέχει ασφάλεια, σέρβις, ελαστικά και τέλη κυκλοφορίας, χωρίς προκαταβολή.",
+   "en": "€170 plus VAT a month for each car, up to 45,000 km. Includes insurance, servicing, tyres and road tax, with no down payment."
+  }
+ },
+ {
+  "product": "lease-yaris",
+  "adam": "26SYMV020173410",
+  "date": "2026-07-28",
+  "org": "ΠΕΡ.ΓΕΝ. ΝΟΣΟΚΟΜΕΙΟ ΑΘΗΝΩΝ 'Ο ΕΥΑΓΓΕΛΙΣΜΟΣ'",
+  "supplier": "AUTOHELLAS ΑΝΩΝΥΜΟΣ ΤΟΥΡΙΣΤΙΚΗ ΕΜΠΟΡΙΚΗ ΕΤΑΙΡΕΙΑ",
+  "ada": "ΨΡΝΖ4690ΩΧ-8ΧΧ",
+  "award": "26AWRD018399558",
+  "desc": "Μίσθωση Toyota Yaris 1.5 Hybrid Active, 1 αυτοκίνητο για 36 μήνες",
+  "qty": 36,
+  "net": 305,
+  "note": {
+   "el": "10.980 € συν ΦΠΑ για 36 μήνες, δηλαδή 305 € συν ΦΠΑ τον μήνα.",
+   "en": "€10,980 plus VAT for 36 months, which is €305 plus VAT a month."
+  }
+ }
+]

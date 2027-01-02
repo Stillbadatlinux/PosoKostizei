@@ -3030,6 +3030,853 @@
     12
    ],
    "vat": 24
+  },
+  {
+   "id": "c3-turbo-plus",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Citroën C3 Turbo 100 PLUS",
+    "en": "Citroën C3 Turbo 100 PLUS"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Citroen C3 Turbo 100hp Manual PLUS καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    14000,
+    30000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Για τον καταναλωτή δείχνουμε τιμοκαταλόγους και αγγελίες αντιπροσωπειών για καινούργια.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. For consumers we show price lists and dealer adverts for new cars."
+   }
+  },
+  {
+   "id": "c3-electric",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Citroën C3 ηλεκτρικό 113 HP",
+    "en": "Citroën C3 electric 113 HP"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Citroen e-C3 113hp Comfort Range MAX καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    20000,
+    45000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Για τον καταναλωτή δείχνουμε τον επίσημο τιμοκατάλογο.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. For consumers we show the official price list."
+   }
+  },
+  {
+   "id": "c3-aircross-plus",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Citroën C3 Aircross Turbo 100 PLUS",
+    "en": "Citroën C3 Aircross Turbo 100 PLUS"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Citroen C3 Aircross Turbo 100hp Manual PLUS καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    15000,
+    32000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Για τον καταναλωτή δείχνουμε τιμοκαταλόγους και αγγελίες αντιπροσωπειών για καινούργια.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. For consumers we show price lists and dealer adverts for new cars."
+   }
+  },
+  {
+   "id": "vitara-gl",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Suzuki Vitara 1.4 GL ήπιο υβριδικό",
+    "en": "Suzuki Vitara 1.4 GL mild hybrid"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Suzuki Vitara 1.4 GL mild hybrid 110hp καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    15000,
+    32000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Για τον καταναλωτή δείχνουμε τιμοκαταλόγους και αγγελίες αντιπροσωπειών για καινούργια.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. For consumers we show price lists and dealer adverts for new cars."
+   }
+  },
+  {
+   "id": "yaris-cross-active",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Toyota Yaris Cross Active Plus",
+    "en": "Toyota Yaris Cross Active Plus"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Toyota Yaris Cross Active Plus hybrid καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    20000,
+    35000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Για τον καταναλωτή δείχνουμε τιμοκαταλόγους και αγγελίες αντιπροσωπειών για καινούργια.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. For consumers we show price lists and dealer adverts for new cars."
+   }
+  },
+  {
+   "id": "sandero-stepway",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Dacia Sandero Stepway Extreme ECO-G 120",
+    "en": "Dacia Sandero Stepway Extreme ECO-G 120"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Dacia Sandero Stepway Extreme Eco-G 120 χειροκίνητο καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    15000,
+    28000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Για τον καταναλωτή δείχνουμε τιμοκαταλόγους και αγγελίες αντιπροσωπειών για καινούργια.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. For consumers we show price lists and dealer adverts for new cars."
+   }
+  },
+  {
+   "id": "sandero",
+   "cat": "vehicles",
+   "kind": "spec",
+   "signed": true,
+   "name": {
+    "el": "Dacia Sandero",
+    "en": "Dacia Sandero"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Dacia Sandero Streetway TCe 100 καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    12000,
+    24000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Η σύμβαση δεν γράφει έκδοση εξοπλισμού, γι’ αυτό δείχνουμε και τη φθηνή και την ακριβότερη έκδοση.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. The contract does not name the trim level, so we show both the cheaper and the dearer trim."
+   }
+  },
+  {
+   "id": "grande-panda",
+   "cat": "vehicles",
+   "kind": "spec",
+   "signed": true,
+   "name": {
+    "el": "Fiat Grande Panda βενζίνης",
+    "en": "Fiat Grande Panda petrol"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "Fiat Grande Panda Turbo 100 βενζίνη καινούργιο",
+   "cpv": [
+    "34110000-1",
+    "34100000-8"
+   ],
+   "range": [
+    14000,
+    26000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Η τιμή του Δημοσίου περιέχει ΦΠΑ και τέλος ταξινόμησης, όπως γράφει η υπογεγραμμένη σύμβαση. Η σύμβαση δεν γράφει έκδοση εξοπλισμού, γι’ αυτό δείχνουμε και τη φθηνή και την ακριβότερη έκδοση.",
+    "en": "The State price includes VAT and registration tax, as written in the signed contract. The contract does not name the trim level, so we show both the cheaper and the dearer trim."
+   }
+  },
+  {
+   "id": "sym-vf185",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Μοτοσικλέτα SYM VF 185",
+    "en": "SYM VF 185 motorcycle"
+   },
+   "unit": {
+    "el": "όχημα",
+    "en": "vehicle"
+   },
+   "q": "SYM VF 185 καινούργιο",
+   "cpv": [
+    "34410000-4"
+   ],
+   "range": [
+    2400,
+    5000
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Παπί της Ελληνικής Αστυνομίας. Η τιμή του Δημοσίου περιέχει ΦΠΑ. Δεν ξέρουμε αν περιέχει εξοπλισμό υπηρεσίας.",
+    "en": "An underbone bike for the Hellenic Police. The State price includes VAT. We do not know whether it includes police equipment."
+   }
+  },
+  {
+   "id": "lease-panda",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Leasing Fiat Panda 1.0 Hybrid",
+    "en": "Fiat Panda 1.0 Hybrid lease"
+   },
+   "unit": {
+    "el": "μήνα",
+    "en": "month"
+   },
+   "q": "leasing Fiat Panda Hybrid μηνιαίο μίσθωμα μαζί με προκαταβολή",
+   "cpv": [
+    "66114000-2",
+    "34110000-1"
+   ],
+   "range": [
+    120,
+    600
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Τιμή ανά μήνα με ΦΠΑ. Οι εταιρείες ζητούν προκαταβολή από τον καταναλωτή. Τη μοιράσαμε στους 48 μήνες του συμβολαίου και την προσθέσαμε στο μίσθωμα. Το Δημόσιο μίσθωσε για 36 μήνες.",
+    "en": "Price per month with VAT. Companies ask consumers for a down payment. We spread it over the 48 months of the lease and added it to the monthly fee. The State leased for 36 months."
+   }
+  },
+  {
+   "id": "lease-yaris",
+   "cat": "vehicles",
+   "kind": "exact",
+   "signed": true,
+   "name": {
+    "el": "Leasing Toyota Yaris 1.5 Hybrid Active",
+    "en": "Toyota Yaris 1.5 Hybrid Active lease"
+   },
+   "unit": {
+    "el": "μήνα",
+    "en": "month"
+   },
+   "q": "leasing Toyota Yaris 1.5 Hybrid Active μηνιαίο μίσθωμα μαζί με προκαταβολή",
+   "cpv": [
+    "66114000-2",
+    "34110000-1"
+   ],
+   "range": [
+    180,
+    800
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Τιμή ανά μήνα με ΦΠΑ. Οι εταιρείες ζητούν προκαταβολή από τον καταναλωτή. Τη μοιράσαμε στους 48 μήνες του συμβολαίου και την προσθέσαμε στο μίσθωμα. Το Δημόσιο μίσθωσε για 36 μήνες.",
+    "en": "Price per month with VAT. Companies ask consumers for a down payment. We spread it over the 48 months of the lease and added it to the monthly fee. The State leased for 36 months."
+   }
+  },
+  {
+   "id": "tyre-205-55-16",
+   "cat": "vehicles",
+   "kind": "spec",
+   "name": {
+    "el": "Ελαστικό αυτοκινήτου 205/55 R16",
+    "en": "Car tyre 205/55 R16"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "ελαστικό 205/55 R16",
+   "cpv": [
+    "34350000-5",
+    "34351000-2",
+    "34351100-3",
+    "34352000-9",
+    "34352100-0",
+    "34352200-1",
+    "34352300-2",
+    "34330000-9",
+    "34913000-0"
+   ],
+   "must": [
+    "205 ?[/ -] ?55 ?[/ -]* ?Z?R? ?16"
+   ],
+   "not": [
+    "ΜΕΤΑΧΕΙΡ|ΖΑΝΤ|RUN ?FLAT|ΑΝΑΓΟΜ",
+    "ΔΙΑΦΟΡ|ΑΙΤΗΜΑ|215/|195/|225/|235/"
+   ],
+   "range": [
+    35,
+    200
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Το Δημόσιο αγοράζει συχνά με τοποθέτηση, χωρίς να το γράφει πάντα. Οι τιμές καταστήματος είναι χωρίς τοποθέτηση.",
+    "en": "The State often buys with fitting, which the contract does not always say. Shop prices are without fitting."
+   }
+  },
+  {
+   "id": "adblue",
+   "cat": "vehicles",
+   "kind": "spec",
+   "name": {
+    "el": "AdBlue, ανά λίτρο",
+    "en": "AdBlue, per litre"
+   },
+   "unit": {
+    "el": "λίτρο",
+    "en": "litre"
+   },
+   "q": "AdBlue 10lt",
+   "cpv": [
+    "24951000-5",
+    "24951100-6",
+    "24951311-8",
+    "24957000-7",
+    "09211000-1",
+    "09211100-2",
+    "09200000-1",
+    "24957200-9",
+    "34300000-0",
+    "34312000-7"
+   ],
+   "must": [
+    "AD ?-? ?BLUE|ΔΙΑΛΥΜΑ ΟΥΡΙΑΣ"
+   ],
+   "not": [
+    ",|ΛΙΠΑΝ|ΕΛΑΙ|ΑΝΤΙΨ|ΓΡΑΣ|ΛΑΔΙ| ΚΑΙ |[+&]|ΑΝΤΛΙΑ|ΑΙΣΘΗΤ|SERVICE|ΔΕΞΑΜ"
+   ],
+   "by": {
+    "unit": "^(ΛΙΤ|LT|LIT)",
+    "desc": "10 ?(LT|ΛΙΤ|L(?![A-Z])|LIT)"
+   },
+   "pack": {
+    "re": "10 ?(LT|ΛΙΤ|L(?![A-Z])|LIT)",
+    "size": 10
+   },
+   "range": [
+    0.3,
+    5
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Το Δημόσιο αγοράζει συχνά σε δεξαμενές χιλίων λίτρων, που κοστίζουν λιγότερο ανά λίτρο. Οι τιμές καταστήματος είναι για δοχείο 10 λίτρων.",
+    "en": "The State often buys it in 1,000-litre tanks, which cost less per litre. Shop prices are for a 10-litre can."
+   }
+  },
+  {
+   "id": "tv-32",
+   "cat": "computers",
+   "kind": "spec",
+   "name": {
+    "el": "Τηλεόραση 32 ιντσών",
+    "en": "32-inch TV"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "Smart τηλεόραση 32\" 4K LED",
+   "cpv": [
+    "32300000-6",
+    "32320000-2",
+    "32324000-0",
+    "32324100-1",
+    "32324600-6",
+    "39710000-2",
+    "92224000-7",
+    "32321200-1",
+    "32321300-2"
+   ],
+   "must": [
+    "ΤΗΛΕΟΡΑΣ|(?<![A-Z])TV(?![A-Z])",
+    "(?<![0-9])32(?![0-9])|(UE|TV|HG)32"
+   ],
+   "not": [
+    " ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΕΓΚΑΤΑΣΤ|ΤΟΠΟΘΕΤ|ΒΑΣΗ|ΔΙΑΔΡΑΣΤ|SIGNAGE|INTERACTIVE|ΕΠΑΓΓΕΛΜ|HOTEL|ΞΕΝΟΔΟΧ|OLED|[0-9]{2}[\"΄’'” ]* ?(ΙΝΤΣΩΝ )?ΚΑΙ |F&U|ΝΗΠΙΑΓΩΓΕΙΟ"
+   ],
+   "range": [
+    80,
+    450
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Οι περισσότερες συμβάσεις γράφουν μόνο τις ίντσες. Οι τιμές καταστήματος είναι για συνηθισμένες smart τηλεοράσεις LED του ίδιου μεγέθους.",
+    "en": "Most contracts state only the screen size. Shop prices are for common LED smart TVs of the same size."
+   }
+  },
+  {
+   "id": "tv-43",
+   "cat": "computers",
+   "kind": "spec",
+   "name": {
+    "el": "Τηλεόραση 43 ιντσών",
+    "en": "43-inch TV"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "Smart τηλεόραση 43\" 4K LED",
+   "cpv": [
+    "32300000-6",
+    "32320000-2",
+    "32324000-0",
+    "32324100-1",
+    "32324600-6",
+    "39710000-2",
+    "92224000-7",
+    "32321200-1",
+    "32321300-2"
+   ],
+   "must": [
+    "ΤΗΛΕΟΡΑΣ|(?<![A-Z])TV(?![A-Z])",
+    "(?<![0-9])43(?![0-9])|(UE|TV|HG)43"
+   ],
+   "not": [
+    " ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΕΓΚΑΤΑΣΤ|ΤΟΠΟΘΕΤ|ΒΑΣΗ|ΔΙΑΔΡΑΣΤ|SIGNAGE|INTERACTIVE|ΕΠΑΓΓΕΛΜ|HOTEL|ΞΕΝΟΔΟΧ|OLED|[0-9]{2}[\"΄’'” ]* ?(ΙΝΤΣΩΝ )?ΚΑΙ |F&U|ΝΗΠΙΑΓΩΓΕΙΟ"
+   ],
+   "range": [
+    120,
+    700
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Οι περισσότερες συμβάσεις γράφουν μόνο τις ίντσες. Οι τιμές καταστήματος είναι για συνηθισμένες smart τηλεοράσεις LED του ίδιου μεγέθους.",
+    "en": "Most contracts state only the screen size. Shop prices are for common LED smart TVs of the same size."
+   }
+  },
+  {
+   "id": "tv-55",
+   "cat": "computers",
+   "kind": "spec",
+   "name": {
+    "el": "Τηλεόραση 55 ιντσών",
+    "en": "55-inch TV"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "Smart τηλεόραση 55\" 4K LED",
+   "cpv": [
+    "32300000-6",
+    "32320000-2",
+    "32324000-0",
+    "32324100-1",
+    "32324600-6",
+    "39710000-2",
+    "92224000-7",
+    "32321200-1",
+    "32321300-2"
+   ],
+   "must": [
+    "ΤΗΛΕΟΡΑΣ|(?<![A-Z])TV(?![A-Z])",
+    "(?<![0-9])55(?![0-9])|(UE|TV|HG)55"
+   ],
+   "not": [
+    " ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΕΓΚΑΤΑΣΤ|ΤΟΠΟΘΕΤ|ΒΑΣΗ|ΔΙΑΔΡΑΣΤ|SIGNAGE|INTERACTIVE|ΕΠΑΓΓΕΛΜ|HOTEL|ΞΕΝΟΔΟΧ|OLED|[0-9]{2}[\"΄’'” ]* ?(ΙΝΤΣΩΝ )?ΚΑΙ |F&U|ΝΗΠΙΑΓΩΓΕΙΟ"
+   ],
+   "range": [
+    180,
+    1100
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Οι περισσότερες συμβάσεις γράφουν μόνο τις ίντσες. Οι τιμές καταστήματος είναι για συνηθισμένες smart τηλεοράσεις LED του ίδιου μεγέθους.",
+    "en": "Most contracts state only the screen size. Shop prices are for common LED smart TVs of the same size."
+   }
+  },
+  {
+   "id": "tv-65",
+   "cat": "computers",
+   "kind": "spec",
+   "name": {
+    "el": "Τηλεόραση 65 ιντσών",
+    "en": "65-inch TV"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "Smart τηλεόραση 65\" 4K LED",
+   "cpv": [
+    "32300000-6",
+    "32320000-2",
+    "32324000-0",
+    "32324100-1",
+    "32324600-6",
+    "39710000-2",
+    "92224000-7",
+    "32321200-1",
+    "32321300-2"
+   ],
+   "must": [
+    "ΤΗΛΕΟΡΑΣ|(?<![A-Z])TV(?![A-Z])",
+    "(?<![0-9])65(?![0-9])|(UE|TV|HG)65"
+   ],
+   "not": [
+    " ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΕΓΚΑΤΑΣΤ|ΤΟΠΟΘΕΤ|ΒΑΣΗ|ΔΙΑΔΡΑΣΤ|SIGNAGE|INTERACTIVE|ΕΠΑΓΓΕΛΜ|HOTEL|ΞΕΝΟΔΟΧ|OLED|[0-9]{2}[\"΄’'” ]* ?(ΙΝΤΣΩΝ )?ΚΑΙ |F&U|ΝΗΠΙΑΓΩΓΕΙΟ"
+   ],
+   "range": [
+    250,
+    1500
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Οι περισσότερες συμβάσεις γράφουν μόνο τις ίντσες. Οι τιμές καταστήματος είναι για συνηθισμένες smart τηλεοράσεις LED του ίδιου μεγέθους.",
+    "en": "Most contracts state only the screen size. Shop prices are for common LED smart TVs of the same size."
+   }
+  },
+  {
+   "id": "tv-75",
+   "cat": "computers",
+   "kind": "spec",
+   "name": {
+    "el": "Τηλεόραση 75 ιντσών",
+    "en": "75-inch TV"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "Smart τηλεόραση 75\" 4K LED",
+   "cpv": [
+    "32300000-6",
+    "32320000-2",
+    "32324000-0",
+    "32324100-1",
+    "32324600-6",
+    "39710000-2",
+    "92224000-7",
+    "32321200-1",
+    "32321300-2"
+   ],
+   "must": [
+    "ΤΗΛΕΟΡΑΣ|(?<![A-Z])TV(?![A-Z])",
+    "(?<![0-9])75(?![0-9])|(UE|TV|HG)75"
+   ],
+   "not": [
+    " ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΕΓΚΑΤΑΣΤ|ΤΟΠΟΘΕΤ|ΒΑΣΗ|ΔΙΑΔΡΑΣΤ|SIGNAGE|INTERACTIVE|ΕΠΑΓΓΕΛΜ|HOTEL|ΞΕΝΟΔΟΧ|OLED|[0-9]{2}[\"΄’'” ]* ?(ΙΝΤΣΩΝ )?ΚΑΙ |F&U|ΝΗΠΙΑΓΩΓΕΙΟ"
+   ],
+   "range": [
+    350,
+    2200
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Οι περισσότερες συμβάσεις γράφουν μόνο τις ίντσες. Οι τιμές καταστήματος είναι για συνηθισμένες smart τηλεοράσεις LED του ίδιου μεγέθους.",
+    "en": "Most contracts state only the screen size. Shop prices are for common LED smart TVs of the same size."
+   }
+  },
+  {
+   "id": "office-hb-2024",
+   "cat": "computers",
+   "kind": "exact",
+   "name": {
+    "el": "Microsoft Office Home & Business 2024",
+    "en": "Microsoft Office Home & Business 2024"
+   },
+   "unit": {
+    "el": "άδεια",
+    "en": "licence"
+   },
+   "q": "Microsoft Office Home & Business 2024",
+   "cpv": [
+    "48000000-8",
+    "30213300-8",
+    "48300000-1",
+    "48624000-8",
+    "48218000-9"
+   ],
+   "must": [
+    "OFF?ICE.*HOME.*BUSINESS.*2024"
+   ],
+   "not": [
+    "FORTI|ΤΕΜΑΧΙΩΝ|,.*,"
+   ],
+   "range": [
+    100,
+    700
+   ],
+   "vat": 24,
+   "note": {
+    "el": "Σύγκριση με την ίδια άδεια, ελληνική έκδοση για έναν υπολογιστή.",
+    "en": "Compared with the same licence, Greek edition for one computer."
+   }
+  },
+  {
+   "id": "semolina",
+   "cat": "food",
+   "kind": "spec",
+   "name": {
+    "el": "Σιμιγδάλι, 500 γρ.",
+    "en": "Semolina, 500 g"
+   },
+   "unit": {
+    "el": "συσκευασία",
+    "en": "pack"
+   },
+   "q": "σιμιγδάλι 500γρ",
+   "cpv": [
+    "15625000-5",
+    "15600000-4",
+    "15871000-4",
+    "15000000-8",
+    "15610000-7",
+    "15612000-1",
+    "15800000-6"
+   ],
+   "must": [
+    "ΣΙΜΙΓΔΑΛ",
+    "(500|0[.,]5) ?(GR|ΓΡ|G|KG|ΚΙΛ)"
+   ],
+   "not": [
+    ",.*,.*,| ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ"
+   ],
+   "range": [
+    0.3,
+    2.5
+   ],
+   "vat": 13
+  },
+  {
+   "id": "chickpeas",
+   "cat": "food",
+   "kind": "spec",
+   "name": {
+    "el": "Ρεβίθια, ανά κιλό",
+    "en": "Chickpeas, per kilo"
+   },
+   "unit": {
+    "el": "κιλό",
+    "en": "kilo"
+   },
+   "q": "ρεβίθια 500γρ",
+   "cpv": [
+    "03212212-9",
+    "03212000-0",
+    "03212200-2",
+    "03212210-5",
+    "03212211-2",
+    "03212213-6",
+    "03212220-8",
+    "15331130-4",
+    "15000000-8",
+    "15330000-0",
+    "15800000-6",
+    "03221210-1"
+   ],
+   "must": [
+    "ΡΕΒ[ΙΥ]Θ"
+   ],
+   "not": [
+    ",.*,.*,| ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΚΟΝΣ|ΒΡΑΣΤ|ΒΙΟΛ|ΑΛΕΥΡ"
+   ],
+   "by": {
+    "unit": "^(KG|KGR|ΚΙΛ|KILO|ΧΙΛΙΟΓΡ)",
+    "desc": "(?<![0-9.,/Χ×X*-])(1|ΕΝΟΣ) ?(KG|KGR|ΚΙΛ|ΚΓ|ΧΙΛΙΟΓΡ|KIΛ)|1000 ?(GR|ΓΡ|G\\b)"
+   },
+   "len": 120,
+   "range": [
+    1,
+    9
+   ],
+   "vat": 13,
+   "note": {
+    "el": "Τα αποφλοιωμένα, τα ψιλά και τα χονδρά κοστίζουν διαφορετικά, και οι συμβάσεις σπάνια το γράφουν.",
+    "en": "Peeled, small and large chickpeas cost different amounts, and contracts rarely say which."
+   }
+  },
+  {
+   "id": "orange-juice",
+   "cat": "food",
+   "kind": "spec",
+   "name": {
+    "el": "Χυμός πορτοκάλι 100%, 1 λίτρο",
+    "en": "100% orange juice, 1 litre"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "χυμός πορτοκάλι 100% 1lt",
+   "cpv": [
+    "15321000-4",
+    "15321100-5",
+    "15320000-7",
+    "15000000-8",
+    "15300000-1",
+    "15980000-1",
+    "15800000-6"
+   ],
+   "must": [
+    "ΧΥΜ.*ΠΟΡΤΟΚ",
+    "(?<![0-9.,])(1|1000) ?(LT|LIT|ΛΙΤ|L(?![A-Z])|ML|ΛΤ)|1000 ?ML"
+   ],
+   "not": [
+    ",.*,.*,| ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΝΕΚΤΑΡ|250|330|ΣΥΜΠΥΚΝ"
+   ],
+   "range": [
+    0.6,
+    4.5
+   ],
+   "vat": 13
+  },
+  {
+   "id": "gouda",
+   "cat": "food",
+   "kind": "spec",
+   "name": {
+    "el": "Τυρί γκούντα, ανά κιλό",
+    "en": "Gouda cheese, per kilo"
+   },
+   "unit": {
+    "el": "κιλό",
+    "en": "kilo"
+   },
+   "q": "γκούντα σε φέτες",
+   "cpv": [
+    "15540000-5",
+    "15544000-3",
+    "15542000-9",
+    "15500000-3",
+    "15543000-6",
+    "15000000-8",
+    "15541000-2",
+    "15800000-6",
+    "15545000-0"
+   ],
+   "must": [
+    "ΓΚΟΥΝΤΑ|GOUDA|ΓΚΟΥΔΑ"
+   ],
+   "not": [
+    ",.*,.*,| ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΕΝΤΑΜ|EDAM|ΦΕΤΑ(?!Σ)|ΤΥΠΟΥ"
+   ],
+   "by": {
+    "unit": "^(KG|KGR|ΚΙΛ|KILO|ΧΙΛΙΟΓΡ)",
+    "desc": "(?<![0-9.,/Χ×X*-])(1|ΕΝΟΣ) ?(KG|KGR|ΚΙΛ|ΚΓ|ΧΙΛΙΟΓΡ|KIΛ)|1000 ?(GR|ΓΡ|G\\b)"
+   },
+   "len": 120,
+   "range": [
+    3,
+    20
+   ],
+   "vat": 13,
+   "note": {
+    "el": "Περιλαμβάνει κομμάτι, φέτες και τριμμένο. Οι τιμές καταστήματος είναι για φέτες.",
+    "en": "Includes blocks, slices and grated cheese. Shop prices are for slices."
+   }
+  },
+  {
+   "id": "tomato-paste",
+   "cat": "food",
+   "kind": "spec",
+   "name": {
+    "el": "Τοματοπελτές, 410 γρ.",
+    "en": "Tomato paste, 410 g"
+   },
+   "unit": {
+    "el": "τεμάχιο",
+    "en": "unit"
+   },
+   "q": "τοματοπολτός 410γρ",
+   "cpv": [
+    "15331425-2",
+    "15331400-1",
+    "15331420-7",
+    "15331427-6",
+    "15331000-7",
+    "15000000-8",
+    "15330000-0",
+    "15800000-6"
+   ],
+   "must": [
+    "(Ν?ΤΟΜΑΤ).*(ΠΕΛΤ|ΠΟΛΤ)|(ΠΕΛΤ|ΠΟΛΤ).*ΤΟΜΑΤ",
+    "4[01]0 ?(GR|ΓΡ|G)"
+   ],
+   "not": [
+    ",.*,.*,| ΚΑΙ |[&+]|ΕΙΔΩΝ|ΔΙΑΦΟΡ",
+    "ΑΛΕΥΡ|ΓΑΛΑ"
+   ],
+   "len": 150,
+   "range": [
+    0.5,
+    4
+   ],
+   "vat": 13
   }
  ]
 }
